@@ -17,7 +17,7 @@ Early development — building feature by feature. See commits for progress.
 | Feature | Status |
 |---|---|
 | Project scaffold | ✅ |
-| EDGAR: `lookup_company` | ⏳ |
+| EDGAR: `lookup_company` | ✅ |
 | EDGAR: `list_filings` | ⏳ |
 | EDGAR: `get_filing_section` | ⏳ |
 | EDGAR: `get_company_facts` | ⏳ |
@@ -61,7 +61,7 @@ _Will populate as features land. Each tool gets a row with arguments and an exam
 
 | Tool | Source | Args | Example prompt |
 |---|---|---|---|
-| _coming soon_ | | | |
+| `lookup_company` | EDGAR | `query`, `limit` | "What's the CIK for NVIDIA?" |
 
 ## Demos
 
